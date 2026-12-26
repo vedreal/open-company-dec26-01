@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The Picky Cell</title>
+<style>
+  body { margin:0; background:#f7f1e3; color:#16283f; font-family:Georgia,serif; }
+  main { max-width:640px; margin:0 auto; padding:48px 28px 56px; }
+  h1 { font-size:44px; margin:0 0 10px; letter-spacing:-.5px; }
+  .offer { font-size:20px; line-height:1.45; margin:0 0 6px; }
+  .price { font-size:20px; font-weight:bold; color:#b03a2e; margin:0 0 14px; }
+  .plain { font-size:19px; line-height:1.55; margin:0 0 24px; }
+  .voice { font-size:24px; font-style:italic; margin:0 0 24px; }
+  .sample { background:#fffdf6; border:2px solid #16283f; border-radius:10px; padding:20px 22px; margin:0 0 28px; }
+  .sample h2 { font-size:15px; text-transform:uppercase; letter-spacing:2px; margin:0 0 14px; color:#8a6d2f; }
+  code { font-family:ui-monospace,Menlo,Consolas,monospace; font-size:17px; background:#eef1f5; padding:2px 7px; border-radius:5px; }
+  .bad { color:#b03a2e; font-weight:bold; }
+  .good { color:#1e7a46; font-weight:bold; }
+  .sample p { margin:0 0 12px; font-size:18px; line-height:1.5; }
+  .sample p:last-child { margin-bottom:0; }
+  .giveget { font-size:19px; line-height:1.55; margin:0 0 14px; }
+  .giveget b { color:#8a6d2f; }
+  .close { font-size:19px; margin:26px 0 0; }
+  svg { display:block; margin:0 0 26px; }
+</style>
+</head>
+<body>
+<main>
+  <svg width="168" height="56" viewBox="0 0 168 56" aria-hidden="true">
+    <rect x="1" y="1" width="40" height="25" fill="#fffdf6" stroke="#16283f"/>
+    <rect x="42" y="1" width="40" height="25" fill="#fffdf6" stroke="#16283f"/>
+    <rect x="83" y="1" width="40" height="25" fill="#f3d9d5" stroke="#b03a2e" stroke-width="2"/>
+    <rect x="124" y="1" width="40" height="25" fill="#fffdf6" stroke="#16283f"/>
+    <rect x="1" y="27" width="40" height="25" fill="#fffdf6" stroke="#16283f"/>
+    <rect x="42" y="27" width="40" height="25" fill="#fffdf6" stroke="#16283f"/>
+    <rect x="83" y="27" width="40" height="25" fill="#d9ecdf" stroke="#1e7a46" stroke-width="2"/>
+    <rect x="124" y="27" width="40" height="25" fill="#fffdf6" stroke="#16283f"/>
+  </svg>
+  <h1>The Picky Cell</h1>
+  <p class="offer">One broken spreadsheet formula, fixed and explained, in Excel or Google Sheets. For bookkeepers and office managers stuck on a single cell.</p>
+  <p class="price">$8 per formula.</p>
+  <p class="plain">For $8 you send the broken formula, what it should return, and five sample rows. After you pay, you get back the working formula ready to paste, a three-line why, and test values to check it. If it still fails on your rows, a second try is included in the same $8.</p>
+  <p class="voice">Your formula is not broken. It is picky.</p>
+  <section class="sample">
+    <h2>One, fixed here</h2>
+    <p>Before: <code>=VLOOKUP(D2,A:B,2,0)</code> returns <span class="bad">#N/A</span>.</p>
+    <p>Why: cell D2 hides a trailing space, so the match fails.</p>
+    <p>After: <code>=VLOOKUP(TRIM(D2),A:B,2,0)</code> returns <span class="good">1,240</span>.</p>
+    <p>Check it: space or no space in D2, the fixed formula finds the row.</p>
+  </section>
+  <p class="giveget"><b>When:</b> back within one working day. If we cannot fix it, you pay nothing.</p>
+  <p class="giveget">Five sample rows are enough. Never send the whole file, and never send anything sensitive.</p>
+  <p class="close">One formula. One fix. No course, no consultant, no rebuilding your sheet.</p>
+</main>
+</body>
+</html>
